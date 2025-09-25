@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<style>
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+ul.menu {
+  background: orange;
+  display: flex;          
+}
+ul.menu > li {
+  position: relative;
+}
+ul.menu > li > a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+ul.menu > li:hover {
+  background: #cc6600;
+}
+ul.menu li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: orange;
+  min-width: 180px;
+  z-index: 1000;
+}
+ul.menu >li:hover >ul {
+  display: block;
+  color: black;
+}
+ul.menu li ul li a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+ul.menu li ul li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 100%;
+  background: orange;
+  min-width: 180px;
+}
+ul.menu li ul li:hover >ul {
+  display: block;
+  color: black;
+}
+ul.menu li ul li ul li a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+ul.menu li ul li:hover {
+  background: #cc6600;
+}
+</style>
+<body>
+<ul class="menu">
+  <li><a href="#">Trang chu</a></li>
+  <li><a href="#">Gioi thieu</a></li>
+  <li>
+    <a href="#">Tin tuc</a>
+    <ul>
+      <li><a href="#">Tin The Thao</a></li>
+      <li><a href="#">Tin The Gioi</a></li>
+      <li><a href="#">Tin Xa Hoi</a></li>
+      <li><a href="#">Khoa hoc cong nghe</a>
+        <ul>
+          <li><a href="#">Khoa học công nghệ</a></li>
+          <li><a href="#">Khoa học máy tính</a></li>
+          <li><a href="#">Khoa học vũ trụ</a></li>
+         </ul>
+      </li>
+    </ul>
+  </li>
+  <li>
+    <a href="#">Liên hệ</a>
+    <ul>
+      <li><a href="#">Khoa học công nghệ</a></li>
+      <li><a href="#">Khoa học máy tính</a></li>
+      <li><a href="#">Khoa học vũ trụ</a></li>
+    </ul>
+  </li>
+  <li><a href="#">Góp ý</a></li>
+</ul>
+
+</body>
+</html>
